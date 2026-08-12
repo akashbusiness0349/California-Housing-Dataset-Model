@@ -1,0 +1,25 @@
+{
+    "service": "California Housing Prediction API",
+    "version": "1.0.0",
+    "framework": "FastAPI",
+    "server": "Uvicorn",
+    "model_file": "/home/akash/Projects/California-Housing-Dataset-Model/models/hist_gradient_boosting_tuned.joblib",
+    "endpoint": "/predict",
+    "health_endpoint": "/",
+    "model_info_endpoint": "/model-info",
+    "features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude",
+        "BedroomRatio"
+    ],
+    "deployment_validation": {
+        "max_prediction_difference": 0.0,
+        "status": "PASSED"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "original_features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude"
+    ],
+    "engineered_features": [
+        "BedroomRatio",
+        "RoomsPerHousehold",
+        "PopulationPerHousehold"
+    ],
+    "selected_features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude",
+        "BedroomRatio"
+    ],
+    "number_of_selected_features": 9
+}

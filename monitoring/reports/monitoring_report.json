@@ -1,0 +1,23 @@
+{
+    "timestamp": "2026-08-12 15:18:12.932508",
+    "logged_predictions": 101,
+    "performance": {
+        "MAE": 0.3084300143669976,
+        "RMSE": 0.4297408119622748,
+        "R2": 0.8400897655057484
+    },
+    "performance_change_percent": {
+        "MAE": -6.4748565385693,
+        "RMSE": -12.401057210533516,
+        "R2": 2.90898003888489
+    },
+    "drift": {
+        "status": "NO_SIGNIFICANT_DRIFT",
+        "threshold_percent": 20,
+        "drifted_features": []
+    },
+    "maintenance": {
+        "status": "MODEL_HEALTHY",
+        "performance_threshold_percent": 20
+    }
+}

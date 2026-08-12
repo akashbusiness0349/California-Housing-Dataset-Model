@@ -1,0 +1,26 @@
+{
+    "baseline_model": {
+        "MAE": 0.3422950637986486,
+        "RMSE": 0.5048700281214182,
+        "R2": 0.8152927640847291
+    },
+    "tuned_model": {
+        "MAE": 0.32238678575837626,
+        "RMSE": 0.4811503956772939,
+        "R2": 0.8322407695869134
+    },
+    "improvement_percent": {
+        "MAE": 5.816116019710753,
+        "RMSE": 4.698166086900272,
+        "R2": 2.078763144820824
+    },
+    "best_parameters": {
+        "model__min_samples_leaf": 50,
+        "model__max_leaf_nodes": 31,
+        "model__max_iter": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.1,
+        "model__l2_regularization": 0.1
+    },
+    "tuning_time_seconds": 5.574403285980225
+}

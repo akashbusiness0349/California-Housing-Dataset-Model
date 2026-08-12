@@ -1,0 +1,24 @@
+{
+    "model": "HistGradientBoostingRegressor",
+    "features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude",
+        "BedroomRatio"
+    ],
+    "random_state": 42,
+    "training_rows": 13209,
+    "validation_rows": 3303,
+    "test_rows": 4128,
+    "training_time_seconds": 0.20039749145507812,
+    "validation_metrics": {
+        "MAE": 0.3422950637986486,
+        "RMSE": 0.5048700281214182,
+        "R2": 0.8152927640847291
+    }
+}
